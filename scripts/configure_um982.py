@@ -3,8 +3,8 @@
 Configure a Unicore UM982 GNSS receiver for use with OxChief.
 
 This talks ONLY to the UM982 over its USB/serial port -- it does NOT touch the
-flight controller. (The ArduPilot side is handled by loading the
-`cfg/OxChief_Cube_Orange_Bad_Boy_UM982.param` file in Mission Planner.)
+flight controller. (The ArduPilot side is set in Mission Planner; see
+docs/UM982_GPS_SETUP.md.)
 
 What it does:
   - Puts the receiver in MODE ROVER  (the #1 misconfiguration: a UM982 left in

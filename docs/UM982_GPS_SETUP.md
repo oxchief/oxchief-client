@@ -124,16 +124,11 @@ enables the NMEA sentences ArduPilot needs on COM1 (including the
 
 ### 2. Load the UM982 ArduPilot parameters
 
-In Mission Planner: **Config → Full Parameter Tree → Load from file → Write
-Params**, using:
-
-```
-cfg/OxChief_Cube_Orange_Bad_Boy_UM982.param
-```
-
-Versus the legacy F9P param file, this set: takes GPS heading instead of compass
-(`EK3_SRC1_YAW=2`), **disables the compass** (`COMPASS_ENABLE=0`, `COMPASS_USE=0`,
-`COMPASS_DISBLMSK=65535`), and runs GPS1 at 230400 (`SERIAL3_BAUD=230`).
+An updated OxChief parameter file is being prepared and will be posted here.
+Until then, set these in Mission Planner (**Config → Full Parameter Tree**):
+GPS heading instead of compass (`EK3_SRC1_YAW=2`), **compass disabled**
+(`COMPASS_ENABLE=0`, `COMPASS_USE=0`, `COMPASS_DISBLMSK=65535`), and GPS1 at
+230400 (`SERIAL3_BAUD=230`).
 
 Then calibrate the accelerometers ([guide](https://ardupilot.org/rover/docs/common-accelerometer-calibration.html)).
 **Skip the Large-Vehicle MagCal compass step** — there is no compass in this setup.
