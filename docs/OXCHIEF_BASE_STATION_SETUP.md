@@ -15,7 +15,7 @@ For sub-inch precision, you're going to want a reliable source of corrections fo
 
 Running your own OxChief GNSS base station has several perks, including:
 
-- No need for cumbersome communications radios -- the RTK corrections are sent and received over your data connection. Your mower will receive corrections wherever you take it. Practically speaking, here's what we mean: you're going to set up the base station once, and you won't think about it again for a long time -- it's just going to work. Your mower will always have solid corrections anywhere you take it within a roughly ~30 mile radius of the base station.
+- No need for cumbersome communications radios -- the RTK corrections are sent and received over your data connection. Your mower can receive corrections wherever it has a data connection. Practically speaking, here's what we mean: once set up, the base station usually needs little attention. Corrections still depend on your internet link and the base station staying up, and they can drop out. When they do, the mower's position and path get worse. Typical range is up to about 30 miles (48 km) from the base station.
 - Super-precise GNSS resolution since you'll often be much closer to your base station that you would a third party base station.
 - No additional corrections fee -- base station functionality is included in your OxChief subscription.
 

@@ -20,7 +20,7 @@ sudo usermod -aG docker $USER
 
 Now you should have Docker installed on your Raspbery Pi. OxChief uses Docker to run on your Pi in an isolated unit called a "container".
 
-We recommend Tailscale (or whatever VPN you prefer) so that you can shell into the Pi on your robot anywhere/anytime as long as the Pi has a network connection (i.e. pi USB tethered to phone's data connection).
+We recommend Tailscale (or whatever VPN you prefer) so that you can shell into the Pi on your robot anywhere/anytime as long as the Pi has a network connection (i.e. pi USB tethered to phone's data connection). Remote access is for setup and maintenance only. Never start or drive the mower unless you are in direct sight of it.
 
 ### Prepare your Cube Orange Flight Controller
 Install ArduPilot Rover firmware on Cube Orange

@@ -10,9 +10,9 @@
 
 #### Virtual Joystick Control
 
-#### Infinite Mission Size
+#### Large Missions (auto-paged)
 
-#### Obstacle Detetction Integration
+#### Obstacle Sensing Integration (aid only)
 
 #### Cloud-based GPS Base Station
 

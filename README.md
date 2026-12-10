@@ -1,13 +1,13 @@
 ![OxChief Experimental Image](docs/images/oxchief-experimental.png "OxChief Experimental")
 
-Robot client for [OxChief](https://oxchief.com/) autonomous mower platform.
+Robot client for [OxChief](https://oxchief.com/) experimental autopilot platform for mowers.
 
 Supports Bad Boy Rambler, Maverick and Maverick HD (model year 2023+). Hardware: [Alpha servo kit](https://shop.oxchief.com/products/oxchief-alpha-bolt-on-servo-assembly) · Just want remote control? [RC kit](https://shop.oxchief.com/products/oxchief-rc)
 
-> :warning: **WARNING: OxChief is experimental software**: it should not be used where it could be in control of human safety. It should not be in control of the safety of anything that you don't want destroyed. It will make unepexected mistakes. It will behave in unexpected ways. Use at your own risk.
+> :warning: **DANGER**: OxChief hardware and software are experimental retrofit controls for heavy mowers with spinning blades, and any radio, autopilot or software you use with them is experimental too. Used with a mower, they can seriously injure or kill people and animals and damage or destroy property, and nothing in them can be relied on to prevent that. Before the first run you must fit a way to shut off the engine and blades from a distance that does not depend on any OxChief hardware or software, and you must test it before every run. You must keep the mower in your direct sight and within range of that shut-off for as long as the engine runs, stay out of its path, and never leave it unattended or run it from indoors or by camera alone. Keep everyone else, including children, bystanders, pets and livestock, out of the mowing area, and stop the mower before anyone comes near.
 
 ## Motivation
-Everyone should own at least one autonomous zero-turn mower. OxChief's mission is to make your mower autonomous with 10x less effort.
+Everyone should own at least one autonomous zero-turn mower. OxChief's mission is to make your mower autonomous with less effort.
 
 ## Overview -- 50,000 feet
 
@@ -22,21 +22,21 @@ In 2019 we [gave an overview](https://deepsouthrobotics.com/2019/08/23/anatomy-o
 
 OxChief is the product of a decade's work to solve this problem. We define a specific set of [hardware](https://shop.oxchief.com)/[software](https://oxchief.com) components for a limited set of mowers (i.e. Bad Boy [Maverick HD](https://badboycountry.com/mowers/maverick-hd) and [Maverick](https://badboycountry.com/mowers/maverick)) so that anyone running OxChief will have repeatable results.
 
-Follow this guide and you will have an autonomous zero-turn mower very soon.
+Follow this guide to build an experimental autopilot for your zero-turn mower. Fit and test your independent remote shut-off before the first run.
 
 ## Overview -- 5,000 feet
 
 ### Intuitive Mowing Control
-Autonomous mowing should be absurdly simple. The endgame is this: you click Start and your mower mows until your yard (or 100 acre sod farm) is entirely mowed without any intervention. Of course, it takes a fair bit of engineering to get to that utopia. OxChief provides intuitive software that makes autonomus mowing this simple.
+Autonomous mowing should be absurdly simple. The goal is this: you click Start and your mower drives the whole pattern while you watch it from where you can see it, with your independent shut-off in hand. Of course, it takes a fair bit of engineering to get to that utopia. OxChief provides intuitive software that makes autonomus mowing this simple.
 
 ### Simple Path Planing
-We should be able to easily define our mowing mission. We want to be able to run routes spanning dozens (or even hundreds) of acres without interruption. OxChief makes defining (and updating) your mower's path super easy.
+We should be able to easily define our mowing mission. We want to plan a large field as one route instead of many small ones. OxChief makes defining (and updating) your mower's path super easy.
 
 ### Legit Servo Solution
-We strongly believe that the factory control levers on an autonomous zero-turn mower should retain their original function. In other words, the left and right control arms should continue to control the left and right wheels as you would expect. This means that the servos used to control the robot should actuate the control arms back and forth. These servos should be robust and easily adjustable to get the steering precisely right. We're happy to offer an in-house designed & fabricated [servo assembly](https://shop.oxchief.com/products/oxchief-alpha-bolt-on-servo-assembly) that's engineered specifically for your Bad Boy Maverick HD mower running OxChief.
+We strongly believe that the factory control levers on an autonomous zero-turn mower should retain their original function. In other words, the left and right control arms should continue to control the left and right wheels as you would expect. With servo power on, the servos can hold the levers and you may not be able to overpower them. Turn servo power off before you drive by hand. This means that the servos used to control the robot should actuate the control arms back and forth. These servos should be robust and easily adjustable to get the steering precisely right. We're happy to offer an in-house designed & fabricated [servo assembly](https://shop.oxchief.com/products/oxchief-alpha-bolt-on-servo-assembly) that's engineered specifically for your Bad Boy Maverick HD mower running OxChief.
 
-### Robust Obstacle Detection
-Adding obstacle detection to your autonomous mower pays immediate dividends in safety and peace-of-mind. OxChief offers an in-house designed & fabricated [obstacle sensor enclosure](https://shop.oxchief.com/products/oxchief-realsense-mount-for-bad-boy-maverick-hd) built for the Intel RealSense D435f camera that's designed to mount on the front of your Maverick HD in less than 15 minutes. On the software side we provide everything you need to set the RealSense camera up as an obstacle sensor for your robot.
+### Obstacle Sensing (optional)
+An optional depth camera lets the autopilot slow and stop for some obstacles it sees. It is an aid only: it can miss people, animals, wires, holes and other objects, and it does not make the mower safe to leave or to run near people. OxChief offers an in-house designed & fabricated [obstacle sensor enclosure](https://shop.oxchief.com/products/oxchief-realsense-mount-for-bad-boy-maverick-hd) built for the Intel RealSense D435f camera that's designed to mount on the front of your Maverick HD in less than 15 minutes. On the software side we provide everything you need to set the RealSense camera up as an obstacle sensor for your robot.
 
 ### Clear Detailed Instructions
 Since your mower was not shipped with autopilot, we'll need to grab a few tools and connect a few wires to get it properly equipped. OxChief is obsessed with making the process of equipping your mower with autopilot as clear and straightforward as possible. 
@@ -47,7 +47,7 @@ OxChief supports 1 mower platform: the Bad Boy [Maverick HD](https://badboycount
 More than once I've wondered if some prescient engineer at Bad Boy built the Maverick HD with a notion of creating an ideal autopilot mower platform. The Maverick HD's autopilot friendly features include:
 
 - ample conspicuous dead space beneath the seat platform allowing seamless install of autopilot electronics and servo linkage assembly
-- category busting 13 gallon fuel capacity allowing dawn-to-dusk cross-country autonomous missions
+- 13 US gallon (about 49 L) fuel tank, so long jobs need fewer refuel stops
 - ideal installation point up front for obstacle sensor
 
 Additonally, the Bad Boy Maverick HD is priced so aggressively relative to other commercial mowers, that you can effectively purchase the mower, equip it with OxChief autopilot, and you still haven't spent the cash you'd have to lay down from a comparable commercial mower from several of the legacy zero-turn manufacturers.
