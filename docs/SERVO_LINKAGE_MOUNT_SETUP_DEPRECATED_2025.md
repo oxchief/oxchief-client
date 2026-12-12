@@ -1,4 +1,4 @@
-> **Superseded.** This guide is out of date and has no safety content. Use [SERVO_LINKAGE_MOUNT_SETUP.md](SERVO_LINKAGE_MOUNT_SETUP.md) instead.
+> **Superseded.** This older guide is out of date. Use [SERVO_LINKAGE_MOUNT_SETUP.md](SERVO_LINKAGE_MOUNT_SETUP.md) instead.
 
 ## Adding Robotic Control to Your Mower
 
@@ -123,7 +123,7 @@ Now the servo assembly is mounted on your mower and you are ready to connect the
 
 ### Attach the servo linkage to your mower
 
-The OxChief servo assembly is designed to let the autopilot move the control arms through the servos. With servo power on, the servos move and hold the levers with force. Keep hands clear, and turn servo power off before you touch the linkage or drive by hand. Notice that an adjustable jack screw sits between the two ball joints connecting the servo plate to the teardrop-shaft-collar-connector. This screw provides approximately 1" of adjustment, enabling you to precisely adjust the servo connection to the autopilot.
+The OxChief servo assembly is designed to let the autopilot move the control arms through the servos. With servo power on, the servos move and hold the levers with force. Keep hands clear. Shut off the engine and turn servo power off before you walk up to the mower or touch the linkage, and leave servo power off while you drive by hand. Notice that an adjustable jack screw sits between the two ball joints connecting the servo plate to the teardrop-shaft-collar-connector. This screw provides approximately 1" of adjustment, enabling you to precisely adjust the servo connection to the autopilot.
 
 Attach the servo linkage to the mower by following these steps:
 
