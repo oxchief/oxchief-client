@@ -1,5 +1,7 @@
 ## OxChief Obstacle Detection Setup
 
+OxChief kits include no obstacle sensor; the depth camera is a separate, experimental add-on, and you must not rely on it to see or stop for a person, an animal or an object. Read the [Safety Notice and Conditions of Use](https://shop.oxchief.com/pages/safety-notice) first.
+
 ### Parts List
 
 | # | Part | Notes |
