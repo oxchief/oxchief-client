@@ -7,7 +7,7 @@ Supports Bad Boy Rambler, Maverick and Maverick HD (model year 2023+). Hardware:
 > :warning: **WARNING**: OxChief hardware and software are experimental retrofit controls for heavy mowers with spinning blades, and any radio, autopilot or software you use with them is experimental too. Used with a mower, they can seriously injure or kill people and animals and damage or destroy property, and nothing in them can be relied on to prevent that. Before the first run you must fit a way to shut off the engine and blades from a distance that does not depend on any OxChief hardware or software. None is included. Test it before every run, and do not run if it fails. You must keep the mower in your direct sight and within range of that shut-off for as long as the engine runs, stay out of its path, and never leave it unattended or run it from indoors or by camera alone. Keep everyone but the operator, and all pets and livestock, at least 30 m (100 ft) from the running mower, and stop the mower before anyone comes near. Nobody rides while it is under remote or autopilot control. Read the full [Safety Notice and Conditions of Use](https://shop.oxchief.com/pages/safety-notice) before you buy or install.
 
 ## Motivation
-Everyone should own at least one autonomous zero-turn mower. OxChief's mission is to make your mower autonomous with less effort.
+Everyone should own at least one autonomous zero-turn mower. OxChief's mission is to make your mower autonomous with 10x less effort.
 
 ## Overview -- 50,000 feet
 
